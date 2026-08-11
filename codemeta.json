@@ -1,0 +1,25 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "itga3-t658r",
+  "version": "0.1.0",
+  "description": "Structural analysis of the ITGA3 Thr658Arg variant.",
+  "license": "https://spdx.org/licenses/MIT",
+  "programmingLanguage": "Python",
+  "runtimePlatform": "Python >=3.11",
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Jozef",
+      "familyName": "Fülöp",
+      "@id": "https://orcid.org/0000-0003-2599-7997"
+    },
+    {
+      "@type": "Person",
+      "givenName": "Martin",
+      "familyName": "Šícho",
+      "@id": "https://orcid.org/0000-0002-8771-1731"
+    }
+  ],
+  "keywords": ["ITGA3", "T658R", "molecular dynamics"]
+}

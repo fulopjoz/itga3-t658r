@@ -1,0 +1,144 @@
+# ITGA3 T658R study - apo wild-type production
+#
+# Six-replica WT production configuration.
+# The published analysis uses the first 50 ns of three retained replicas.
+#
+# The deposited PDB contains the protein chains and seven structural metals.
+# Stage 02 solvates this input directly.
+
+pipeline_version: "itga3-t658r-md/1.0.0-apo-wt"
+
+# ----------------------------------------------------------------------
+# Paths (all repo-relative)
+# ----------------------------------------------------------------------
+paths:
+  input_complex_pdb: "data/structures/wt.pdb"
+  output_root:       "output/md/apo_wt"
+
+# ----------------------------------------------------------------------
+# Force field.
+# ----------------------------------------------------------------------
+forcefield:
+  protein:        "amber14-all.xml"            # AMBER14 protein force field
+  water:          "amber14/tip3p.xml"          # TIP3P matches the ion parameters
+  metals:         "li_merz_2013_iod"
+  nonbonded_method: "PME"
+  nonbonded_cutoff_nm: 1.0
+  constraints:      "HBonds"                   # constrain bonds to hydrogen
+
+# ----------------------------------------------------------------------
+# System construction
+# ----------------------------------------------------------------------
+system:
+  solvent_padding_nm: 1.0
+  ionic_strength_M:   0.15                     # 150 mM NaCl
+  water_model_for_addsolvent: "tip3p"
+  ph: 7.4
+  build_seed: 658
+  box_shape: "dodecahedron"                    # Rhombic dodecahedron reduces solvent volume
+  # Structural metals are read from the input PDB.
+  metals:
+    enabled: true
+    iod_xml: "auto"
+
+# ----------------------------------------------------------------------
+# Equilibration protocol.
+# Production equilibration.
+# ----------------------------------------------------------------------
+equilibration:
+  minimization_tolerance_kj_per_mol_nm: 1.0          # tight minimisation tolerance
+  minimization_rounds: 3                             # L-BFGS restart each round escapes the plateau
+  minimization_iters_per_round: 10000
+  post_min_max_force_warn_kj_per_mol_nm: 100         # warn above this value
+  post_min_max_force_abort_kj_per_mol_nm: 100000     # abort above this value
+  temperature_K:    310                              # simulation temperature
+  pressure_bar:     1.0
+
+  # Stage 04 NVT.
+  nvt:
+    substage_4a:                                     # step6.1
+      duration_ps: 60
+      dt_fs: 1.0
+      k_bb_kj_per_mol_nm2: 4000
+      k_sc_kj_per_mol_nm2: 2000
+    substage_4b:                                     # step6.2
+      duration_ps: 60
+      dt_fs: 1.0
+      k_bb_kj_per_mol_nm2: 2000
+      k_sc_kj_per_mol_nm2: 1000
+    report_interval_steps: 1000                       # 1 ps at 1 fs
+
+  # Stage 05 NPT.
+  npt:
+    barostat: "MonteCarloBarostat"
+    barostat_freq: 25
+    substage_5a:                                     # step6.3
+      duration_ps: 60
+      dt_fs: 2.0
+      k_bb_kj_per_mol_nm2: 1000
+      k_sc_kj_per_mol_nm2: 500
+    substage_5b:                                     # step6.4
+      duration_ps: 60
+      dt_fs: 2.0
+      k_bb_kj_per_mol_nm2: 500
+      k_sc_kj_per_mol_nm2: 200
+    substage_5c:                                     # step6.5
+      duration_ps: 60
+      dt_fs: 2.0
+      k_bb_kj_per_mol_nm2: 200
+      k_sc_kj_per_mol_nm2: 50
+    substage_5d:                                     # step6.6
+      duration_ps: 60
+      dt_fs: 2.0
+      k_bb_kj_per_mol_nm2: 50
+      k_sc_kj_per_mol_nm2: 0
+    substage_5e:                                     # unrestrained NPT pre-production
+      duration_ps: 60
+      dt_fs: 2.0
+      k_bb_kj_per_mol_nm2: 0
+      k_sc_kj_per_mol_nm2: 0
+    report_interval_steps: 2500
+    min_density_g_per_cm3: 0.985
+    max_density_g_per_cm3: 1.015
+
+# ----------------------------------------------------------------------
+# Production.
+# ----------------------------------------------------------------------
+production:
+  duration_ns:    100
+  use_hmr:        false                              # HMR is disabled for this system
+  hmr_factor_amu: 2.016                              # (ignored when use_hmr=false)
+  timestep_fs:    3.0                                # production timestep
+  temperature_K:  310
+  pressure_bar:   1.0
+  checkpoint_interval_ns: 1                          # checkpoint interval
+  dcd_interval_ps: 10                                # write one frame every 10 ps
+
+# ----------------------------------------------------------------------
+# Replicas.
+# ----------------------------------------------------------------------
+replicas:
+  count: 6
+  seeds: [42, 137, 2026, 7, 21, 53]
+
+# ----------------------------------------------------------------------
+# Invariant checks.
+# ----------------------------------------------------------------------
+invariants:
+  max_energy_drift_pct_per_ns:  0.5
+  max_atom_distance_from_origin_nm: 1000   # position bound for runaway trajectories
+  max_nan_tolerated: 0
+  min_density_g_per_cm3: 0.985
+  max_density_g_per_cm3: 1.015
+  expected_atom_count_min: 500_000                  # ECTO: TM-truncated → smaller box than full-length 1.46M
+  expected_atom_count_max: 1_700_000
+
+# ----------------------------------------------------------------------
+# Resources
+# ----------------------------------------------------------------------
+resources:
+  gpu_required:           true
+  gpu_memory_min_gb:      11
+  cpu_per_task:           2
+  per_replica_walltime_h: 24                         # walltime per replica
+  scratch_dir_env:        "SCRATCHDIR"

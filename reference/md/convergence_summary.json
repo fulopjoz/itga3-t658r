@@ -1,0 +1,64 @@
+{
+  "date": "2026-06-08",
+  "description": "Apo-ectodomain MD convergence diagnostics (Supplementary): block-averaged genu-angle SEM, \u03b13-C\u03b1 replica subspace overlap. WT vs T658R, first 100 frames = 50 ns.",
+  "window_ns": 50.0,
+  "dt_ns": 0.5,
+  "n_replicas": {
+    "apoWT": 3,
+    "apoT": 8
+  },
+  "block_sem_genu": {
+    "method": "Flyvbjerg-Petersen / Grossfield-Zuckerman block averaging of the per-frame genu angle pooled across replicas; plateau SEM = conservative (max) SEM over block lengths leaving >=4 blocks; plateau SEM accounts for serial correlation.",
+    "per_arm": {
+      "apoWT": {
+        "plateau_sem_deg": 0.6048865363091089,
+        "plateau_block_len": 68,
+        "plateau_block_ns": 34.0,
+        "naive_sem_deg": 0.15074610762400736,
+        "n_frames_pooled": 300,
+        "inflation_vs_naive": 4.012617943130072
+      },
+      "apoT": {
+        "plateau_sem_deg": 0.8613454246446629,
+        "plateau_block_len": 189,
+        "plateau_block_ns": 94.5,
+        "naive_sem_deg": 0.10435405764230775,
+        "n_frames_pooled": 800,
+        "inflation_vs_naive": 8.254067394265386
+      }
+    },
+    "genu_gap_deg": 7.9652061239878265,
+    "genu_arm_means_deg": {
+      "apoWT": 138.75460184733072,
+      "apoT": 130.7893957233429
+    },
+    "combined_plateau_sem_on_gap_deg": 1.0525225234475155,
+    "gap_over_combined_sem": 7.567729855222442,
+    "gap_robust": true
+  },
+  "replica_subspace_overlap": {
+    "alpha3_ca_count": 991,
+    "alignment_ref": "apoWT_rep_1_frame0",
+    "covariance_overlap_omega": {
+      "definition": "Omega = 1 - ||Ci^0.5 - Cj^0.5||_F / sqrt(trCi+trCj) (Hess 2002; Romo & Grossfield 2011)",
+      "mean_within_apoWT": 0.33245490747166206,
+      "mean_within_apoT": 0.331485967262104,
+      "mean_between_arm": 0.3117953712951688
+    },
+    "rep_labels": [
+      "apoWT:rep_1",
+      "apoWT:rep_2",
+      "apoWT:rep_3",
+      "apoT:rep_1",
+      "apoT:rep_2",
+      "apoT:rep_3",
+      "apoT:rep_4",
+      "apoT:rep_5",
+      "apoT:rep_6",
+      "apoT:rep_7",
+      "apoT:rep_8"
+    ],
+    "between_lower_than_within": true,
+    "within_arm_converged_omega_ge_0p5": false
+  }
+}

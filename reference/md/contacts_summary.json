@@ -1,0 +1,1247 @@
+{
+  "date": "2026-06-08",
+  "analysis": "apo-ectodomain contacts / H-bonds / residue-658 environment (WT vs T658R ectodomain)",
+  "region": {
+    "chain": "alpha3 (chain index 0)",
+    "resSeq_lo": 580,
+    "resSeq_hi": 760,
+    "n_residues": 181
+  },
+  "n_reps": {
+    "apoWT": 3,
+    "apoT": 8
+  },
+  "thresholds_A": {
+    "contact_residue_residue": 8.0,
+    "env_membership_658": 5.0,
+    "occupancy_and_saltbridge": 4.0,
+    "seq_separation_excluded": 2
+  },
+  "method_note": "Frames 50:100 define the contact-frequency, residue-658 occupancy, and salt-bridge window. H-bond occupancy uses all 100 frames. Contact frequency is the mean across replicas of the fraction of frames with a residue-pair heavy-atom distance below 8 A. The 658 environment contains partner side-chain heavy atoms within 5 A; occupancy uses a 4 A distance threshold. H-bonds use mdtraj.wernet_nilsson. Salt bridges use cationic N to carboxylate O distances below 4 A. Frames are 0.5 ns apart, so occupancies are snapshot fractions for comparison between arms, not contact lifetimes.",
+  "hbond_detector": {
+    "apoWT": "wernet_nilsson fired on 3/3 replicas",
+    "apoT": "wernet_nilsson fired on 8/8 replicas"
+  },
+  "contacts": {
+    "top_gained_by_T658R": [
+      {
+        "res_i": "PRO690",
+        "res_j": "CYS702",
+        "resseq_i": 690,
+        "resseq_j": 702,
+        "delta_freq": 0.738,
+        "freq_apoT": 0.877,
+        "freq_apoWT": 0.14,
+        "involves_658": false
+      },
+      {
+        "res_i": "LEU684",
+        "res_j": "ILE718",
+        "resseq_i": 684,
+        "resseq_j": 718,
+        "delta_freq": 0.695,
+        "freq_apoT": 0.915,
+        "freq_apoWT": 0.22,
+        "involves_658": false
+      },
+      {
+        "res_i": "THR658",
+        "res_j": "THR662",
+        "resseq_i": 658,
+        "resseq_j": 662,
+        "delta_freq": 0.581,
+        "freq_apoT": 0.647,
+        "freq_apoWT": 0.067,
+        "involves_658": true
+      },
+      {
+        "res_i": "ARG689",
+        "res_j": "CYS702",
+        "resseq_i": 689,
+        "resseq_j": 702,
+        "delta_freq": 0.528,
+        "freq_apoT": 0.715,
+        "freq_apoWT": 0.187,
+        "involves_658": false
+      },
+      {
+        "res_i": "CYS702",
+        "res_j": "GLU715",
+        "resseq_i": 702,
+        "resseq_j": 715,
+        "delta_freq": 0.457,
+        "freq_apoT": 0.457,
+        "freq_apoWT": 0.0,
+        "involves_658": false
+      },
+      {
+        "res_i": "ALA629",
+        "res_j": "THR658",
+        "resseq_i": 629,
+        "resseq_j": 658,
+        "delta_freq": 0.4,
+        "freq_apoT": 0.4,
+        "freq_apoWT": 0.0,
+        "involves_658": true
+      },
+      {
+        "res_i": "PRO690",
+        "res_j": "GLU703",
+        "resseq_i": 690,
+        "resseq_j": 703,
+        "delta_freq": 0.357,
+        "freq_apoT": 0.51,
+        "freq_apoWT": 0.153,
+        "involves_658": false
+      },
+      {
+        "res_i": "ALA693",
+        "res_j": "ALA696",
+        "resseq_i": 693,
+        "resseq_j": 696,
+        "delta_freq": 0.352,
+        "freq_apoT": 0.885,
+        "freq_apoWT": 0.533,
+        "involves_658": false
+      },
+      {
+        "res_i": "PHE708",
+        "res_j": "LEU716",
+        "resseq_i": 708,
+        "resseq_j": 716,
+        "delta_freq": 0.334,
+        "freq_apoT": 0.447,
+        "freq_apoWT": 0.113,
+        "involves_658": false
+      },
+      {
+        "res_i": "ALA696",
+        "res_j": "GLU703",
+        "resseq_i": 696,
+        "resseq_j": 703,
+        "delta_freq": 0.33,
+        "freq_apoT": 0.33,
+        "freq_apoWT": 0.0,
+        "involves_658": false
+      },
+      {
+        "res_i": "PRO690",
+        "res_j": "LEU704",
+        "resseq_i": 690,
+        "resseq_j": 704,
+        "delta_freq": 0.32,
+        "freq_apoT": 0.36,
+        "freq_apoWT": 0.04,
+        "involves_658": false
+      },
+      {
+        "res_i": "LEU653",
+        "res_j": "VAL688",
+        "resseq_i": 653,
+        "resseq_j": 688,
+        "delta_freq": 0.31,
+        "freq_apoT": 0.67,
+        "freq_apoWT": 0.36,
+        "involves_658": false
+      },
+      {
+        "res_i": "PRO691",
+        "res_j": "GLU703",
+        "resseq_i": 691,
+        "resseq_j": 703,
+        "delta_freq": 0.304,
+        "freq_apoT": 0.357,
+        "freq_apoWT": 0.053,
+        "involves_658": false
+      },
+      {
+        "res_i": "LEU716",
+        "res_j": "LEU738",
+        "resseq_i": 716,
+        "resseq_j": 738,
+        "delta_freq": 0.285,
+        "freq_apoT": 0.445,
+        "freq_apoWT": 0.16,
+        "involves_658": false
+      },
+      {
+        "res_i": "GLU622",
+        "res_j": "HIS671",
+        "resseq_i": 622,
+        "resseq_j": 671,
+        "delta_freq": 0.283,
+        "freq_apoT": 0.823,
+        "freq_apoWT": 0.54,
+        "involves_658": false
+      },
+      {
+        "res_i": "GLN610",
+        "res_j": "GLU614",
+        "resseq_i": 610,
+        "resseq_j": 614,
+        "delta_freq": 0.278,
+        "freq_apoT": 0.285,
+        "freq_apoWT": 0.007,
+        "involves_658": false
+      },
+      {
+        "res_i": "GLY724",
+        "res_j": "HIS728",
+        "resseq_i": 724,
+        "resseq_j": 728,
+        "delta_freq": 0.248,
+        "freq_apoT": 0.695,
+        "freq_apoWT": 0.447,
+        "involves_658": false
+      },
+      {
+        "res_i": "GLU664",
+        "res_j": "ASN746",
+        "resseq_i": 664,
+        "resseq_j": 746,
+        "delta_freq": 0.246,
+        "freq_apoT": 0.673,
+        "freq_apoWT": 0.427,
+        "involves_658": false
+      },
+      {
+        "res_i": "CYS621",
+        "res_j": "ARG710",
+        "resseq_i": 621,
+        "resseq_j": 710,
+        "delta_freq": 0.235,
+        "freq_apoT": 0.835,
+        "freq_apoWT": 0.6,
+        "involves_658": false
+      },
+      {
+        "res_i": "GLU703",
+        "res_j": "PRO707",
+        "resseq_i": 703,
+        "resseq_j": 707,
+        "delta_freq": 0.23,
+        "freq_apoT": 0.41,
+        "freq_apoWT": 0.18,
+        "involves_658": false
+      },
+      {
+        "res_i": "ILE718",
+        "res_j": "GLU721",
+        "resseq_i": 718,
+        "resseq_j": 721,
+        "delta_freq": 0.229,
+        "freq_apoT": 0.662,
+        "freq_apoWT": 0.433,
+        "involves_658": false
+      },
+      {
+        "res_i": "GLN626",
+        "res_j": "GLU664",
+        "resseq_i": 626,
+        "resseq_j": 664,
+        "delta_freq": 0.224,
+        "freq_apoT": 0.297,
+        "freq_apoWT": 0.073,
+        "involves_658": false
+      },
+      {
+        "res_i": "LYS650",
+        "res_j": "LEU685",
+        "resseq_i": 650,
+        "resseq_j": 685,
+        "delta_freq": 0.223,
+        "freq_apoT": 0.543,
+        "freq_apoWT": 0.32,
+        "involves_658": false
+      },
+      {
+        "res_i": "PRO691",
+        "res_j": "CYS702",
+        "resseq_i": 691,
+        "resseq_j": 702,
+        "delta_freq": 0.222,
+        "freq_apoT": 0.222,
+        "freq_apoWT": 0.0,
+        "involves_658": false
+      },
+      {
+        "res_i": "PHE701",
+        "res_j": "SER739",
+        "resseq_i": 701,
+        "resseq_j": 739,
+        "delta_freq": 0.218,
+        "freq_apoT": 0.565,
+        "freq_apoWT": 0.347,
+        "involves_658": false
+      }
+    ],
+    "top_lost_by_T658R": [
+      {
+        "res_i": "ILE655",
+        "res_j": "CYS694",
+        "resseq_i": 655,
+        "resseq_j": 694,
+        "delta_freq": -0.719,
+        "freq_apoT": 0.268,
+        "freq_apoWT": 0.987,
+        "involves_658": false
+      },
+      {
+        "res_i": "GLU614",
+        "res_j": "PRO707",
+        "resseq_i": 614,
+        "resseq_j": 707,
+        "delta_freq": -0.697,
+        "freq_apoT": 0.15,
+        "freq_apoWT": 0.847,
+        "involves_658": false
+      },
+      {
+        "res_i": "GLU614",
+        "res_j": "LYS709",
+        "resseq_i": 614,
+        "resseq_j": 709,
+        "delta_freq": -0.653,
+        "freq_apoT": 0.08,
+        "freq_apoWT": 0.733,
+        "involves_658": false
+      },
+      {
+        "res_i": "GLN695",
+        "res_j": "ILE718",
+        "resseq_i": 695,
+        "resseq_j": 718,
+        "delta_freq": -0.558,
+        "freq_apoT": 0.395,
+        "freq_apoWT": 0.953,
+        "involves_658": false
+      },
+      {
+        "res_i": "LYS613",
+        "res_j": "PRO617",
+        "resseq_i": 613,
+        "resseq_j": 617,
+        "delta_freq": -0.543,
+        "freq_apoT": 0.43,
+        "freq_apoWT": 0.973,
+        "involves_658": false
+      },
+      {
+        "res_i": "THR676",
+        "res_j": "CYS694",
+        "resseq_i": 676,
+        "resseq_j": 694,
+        "delta_freq": -0.505,
+        "freq_apoT": 0.075,
+        "freq_apoWT": 0.58,
+        "involves_658": false
+      },
+      {
+        "res_i": "GLN612",
+        "res_j": "ASP618",
+        "resseq_i": 612,
+        "resseq_j": 618,
+        "delta_freq": -0.492,
+        "freq_apoT": 0.375,
+        "freq_apoWT": 0.867,
+        "involves_658": false
+      },
+      {
+        "res_i": "ALA693",
+        "res_j": "ILE718",
+        "resseq_i": 693,
+        "resseq_j": 718,
+        "delta_freq": -0.491,
+        "freq_apoT": 0.502,
+        "freq_apoWT": 0.993,
+        "involves_658": false
+      },
+      {
+        "res_i": "LEU677",
+        "res_j": "GLN695",
+        "resseq_i": 677,
+        "resseq_j": 695,
+        "delta_freq": -0.468,
+        "freq_apoT": 0.465,
+        "freq_apoWT": 0.933,
+        "involves_658": false
+      },
+      {
+        "res_i": "GLN612",
+        "res_j": "PRO617",
+        "resseq_i": 612,
+        "resseq_j": 617,
+        "delta_freq": -0.466,
+        "freq_apoT": 0.428,
+        "freq_apoWT": 0.893,
+        "involves_658": false
+      },
+      {
+        "res_i": "CYS615",
+        "res_j": "HIS743",
+        "resseq_i": 615,
+        "resseq_j": 743,
+        "delta_freq": -0.461,
+        "freq_apoT": 0.072,
+        "freq_apoWT": 0.533,
+        "involves_658": false
+      },
+      {
+        "res_i": "LEU685",
+        "res_j": "CYS702",
+        "resseq_i": 685,
+        "resseq_j": 702,
+        "delta_freq": -0.436,
+        "freq_apoT": 0.218,
+        "freq_apoWT": 0.653,
+        "involves_658": false
+      },
+      {
+        "res_i": "CYS694",
+        "res_j": "MET714",
+        "resseq_i": 694,
+        "resseq_j": 714,
+        "delta_freq": -0.428,
+        "freq_apoT": 0.312,
+        "freq_apoWT": 0.74,
+        "involves_658": false
+      },
+      {
+        "res_i": "LYS613",
+        "res_j": "ASP618",
+        "resseq_i": 613,
+        "resseq_j": 618,
+        "delta_freq": -0.404,
+        "freq_apoT": 0.582,
+        "freq_apoWT": 0.987,
+        "involves_658": false
+      },
+      {
+        "res_i": "ALA693",
+        "res_j": "LEU717",
+        "resseq_i": 693,
+        "resseq_j": 717,
+        "delta_freq": -0.382,
+        "freq_apoT": 0.565,
+        "freq_apoWT": 0.947,
+        "involves_658": false
+      },
+      {
+        "res_i": "ALA696",
+        "res_j": "ILE718",
+        "resseq_i": 696,
+        "resseq_j": 718,
+        "delta_freq": -0.381,
+        "freq_apoT": 0.193,
+        "freq_apoWT": 0.573,
+        "involves_658": false
+      },
+      {
+        "res_i": "GLY692",
+        "res_j": "LEU716",
+        "resseq_i": 692,
+        "resseq_j": 716,
+        "delta_freq": -0.378,
+        "freq_apoT": 0.475,
+        "freq_apoWT": 0.853,
+        "involves_658": false
+      },
+      {
+        "res_i": "CYS615",
+        "res_j": "PRO707",
+        "resseq_i": 615,
+        "resseq_j": 707,
+        "delta_freq": -0.364,
+        "freq_apoT": 0.623,
+        "freq_apoWT": 0.987,
+        "involves_658": false
+      },
+      {
+        "res_i": "ASN619",
+        "res_j": "HIS671",
+        "resseq_i": 619,
+        "resseq_j": 671,
+        "delta_freq": -0.362,
+        "freq_apoT": 0.338,
+        "freq_apoWT": 0.7,
+        "involves_658": false
+      },
+      {
+        "res_i": "GLY616",
+        "res_j": "ASP669",
+        "resseq_i": 616,
+        "resseq_j": 669,
+        "delta_freq": -0.362,
+        "freq_apoT": 0.545,
+        "freq_apoWT": 0.907,
+        "involves_658": false
+      },
+      {
+        "res_i": "LYS613",
+        "res_j": "PRO707",
+        "resseq_i": 613,
+        "resseq_j": 707,
+        "delta_freq": -0.36,
+        "freq_apoT": 0.56,
+        "freq_apoWT": 0.92,
+        "involves_658": false
+      },
+      {
+        "res_i": "SER687",
+        "res_j": "PRO691",
+        "resseq_i": 687,
+        "resseq_j": 691,
+        "delta_freq": -0.346,
+        "freq_apoT": 0.588,
+        "freq_apoWT": 0.933,
+        "involves_658": false
+      },
+      {
+        "res_i": "CYS694",
+        "res_j": "LEU704",
+        "resseq_i": 694,
+        "resseq_j": 704,
+        "delta_freq": -0.343,
+        "freq_apoT": 0.53,
+        "freq_apoWT": 0.873,
+        "involves_658": false
+      },
+      {
+        "res_i": "PHE611",
+        "res_j": "HIS671",
+        "resseq_i": 611,
+        "resseq_j": 671,
+        "delta_freq": -0.342,
+        "freq_apoT": 0.285,
+        "freq_apoWT": 0.627,
+        "involves_658": false
+      },
+      {
+        "res_i": "ALA693",
+        "res_j": "GLU715",
+        "resseq_i": 693,
+        "resseq_j": 715,
+        "delta_freq": -0.338,
+        "freq_apoT": 0.615,
+        "freq_apoWT": 0.953,
+        "involves_658": false
+      }
+    ],
+    "max_abs_delta_freq": 0.738
+  },
+  "residue_658_environment": {
+    "mutant_residue": {
+      "apoWT": "THR658",
+      "apoT": "ARG658"
+    },
+    "partners_within_5A_apoT": [
+      624,
+      626,
+      627,
+      628,
+      662,
+      664,
+      711,
+      713,
+      715
+    ],
+    "partners_within_5A_apoWT": [
+      626,
+      628,
+      711,
+      713
+    ],
+    "per_partner_occupancy_lt4A": [
+      {
+        "partner_resseq": 628,
+        "occ_lt4A_apoT": 0.468,
+        "occ_lt4A_apoWT": 0.06,
+        "delta_occ_T_minus_WT": 0.408,
+        "min_dist_A_apoT": 2.97,
+        "min_dist_A_apoWT": 2.89
+      },
+      {
+        "partner_resseq": 626,
+        "occ_lt4A_apoT": 0.703,
+        "occ_lt4A_apoWT": 0.367,
+        "delta_occ_T_minus_WT": 0.336,
+        "min_dist_A_apoT": 2.66,
+        "min_dist_A_apoWT": 3.21
+      },
+      {
+        "partner_resseq": 713,
+        "occ_lt4A_apoT": 0.48,
+        "occ_lt4A_apoWT": 0.613,
+        "delta_occ_T_minus_WT": -0.133,
+        "min_dist_A_apoT": 2.87,
+        "min_dist_A_apoWT": 3.12
+      },
+      {
+        "partner_resseq": 662,
+        "occ_lt4A_apoT": 0.005,
+        "occ_lt4A_apoWT": 0.0,
+        "delta_occ_T_minus_WT": 0.005,
+        "min_dist_A_apoT": 3.5,
+        "min_dist_A_apoWT": 7.16
+      },
+      {
+        "partner_resseq": 624,
+        "occ_lt4A_apoT": 0.003,
+        "occ_lt4A_apoWT": 0.0,
+        "delta_occ_T_minus_WT": 0.003,
+        "min_dist_A_apoT": 3.91,
+        "min_dist_A_apoWT": 5.0
+      },
+      {
+        "partner_resseq": 627,
+        "occ_lt4A_apoT": 0.0,
+        "occ_lt4A_apoWT": 0.0,
+        "delta_occ_T_minus_WT": 0.0,
+        "min_dist_A_apoT": 4.88,
+        "min_dist_A_apoWT": 5.16
+      },
+      {
+        "partner_resseq": 664,
+        "occ_lt4A_apoT": 0.0,
+        "occ_lt4A_apoWT": 0.0,
+        "delta_occ_T_minus_WT": 0.0,
+        "min_dist_A_apoT": 4.26,
+        "min_dist_A_apoWT": 11.43
+      },
+      {
+        "partner_resseq": 711,
+        "occ_lt4A_apoT": 0.0,
+        "occ_lt4A_apoWT": 0.0,
+        "delta_occ_T_minus_WT": 0.0,
+        "min_dist_A_apoT": 4.31,
+        "min_dist_A_apoWT": 4.85
+      },
+      {
+        "partner_resseq": 715,
+        "occ_lt4A_apoT": 0.0,
+        "occ_lt4A_apoWT": 0.0,
+        "delta_occ_T_minus_WT": 0.0,
+        "min_dist_A_apoT": 4.75,
+        "min_dist_A_apoWT": 5.88
+      }
+    ],
+    "new_persistent_contacts_unique_to_T658R": []
+  },
+  "hbonds_differential_top": [
+    {
+      "donor_resseq": 660,
+      "donor_atom": "OG1",
+      "acceptor_resseq": 658,
+      "acceptor_atom": "OG1",
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.317,
+      "delta_occ_T_minus_WT": -0.317,
+      "involves_658": true
+    },
+    {
+      "donor_resseq": 695,
+      "donor_atom": "N",
+      "acceptor_resseq": 701,
+      "acceptor_atom": "O",
+      "occ_apoT": 0.603,
+      "occ_apoWT": 0.91,
+      "delta_occ_T_minus_WT": -0.307,
+      "involves_658": false
+    },
+    {
+      "donor_resseq": 616,
+      "donor_atom": "N",
+      "acceptor_resseq": 614,
+      "acceptor_atom": "O",
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.28,
+      "delta_occ_T_minus_WT": -0.28,
+      "involves_658": false
+    },
+    {
+      "donor_resseq": 703,
+      "donor_atom": "N",
+      "acceptor_resseq": 693,
+      "acceptor_atom": "O",
+      "occ_apoT": 0.477,
+      "occ_apoWT": 0.243,
+      "delta_occ_T_minus_WT": 0.234,
+      "involves_658": false
+    },
+    {
+      "donor_resseq": 658,
+      "donor_atom": "OG1",
+      "acceptor_resseq": 712,
+      "acceptor_atom": "O",
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.223,
+      "delta_occ_T_minus_WT": -0.223,
+      "involves_658": true
+    },
+    {
+      "donor_resseq": 701,
+      "donor_atom": "N",
+      "acceptor_resseq": 695,
+      "acceptor_atom": "O",
+      "occ_apoT": 0.158,
+      "occ_apoWT": 0.373,
+      "delta_occ_T_minus_WT": -0.216,
+      "involves_658": false
+    },
+    {
+      "donor_resseq": 612,
+      "donor_atom": "NE2",
+      "acceptor_resseq": 613,
+      "acceptor_atom": "O",
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.2,
+      "delta_occ_T_minus_WT": -0.2,
+      "involves_658": false
+    },
+    {
+      "donor_resseq": 671,
+      "donor_atom": "ND1",
+      "acceptor_resseq": 742,
+      "acceptor_atom": "OG",
+      "occ_apoT": 0.186,
+      "occ_apoWT": 0.003,
+      "delta_occ_T_minus_WT": 0.183,
+      "involves_658": false
+    },
+    {
+      "donor_resseq": 710,
+      "donor_atom": "NH2",
+      "acceptor_resseq": 614,
+      "acceptor_atom": "O",
+      "occ_apoT": 0.014,
+      "occ_apoWT": 0.197,
+      "delta_occ_T_minus_WT": -0.183,
+      "involves_658": false
+    },
+    {
+      "donor_resseq": 615,
+      "donor_atom": "N",
+      "acceptor_resseq": 613,
+      "acceptor_atom": "O",
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.18,
+      "delta_occ_T_minus_WT": -0.18,
+      "involves_658": false
+    },
+    {
+      "donor_resseq": 710,
+      "donor_atom": "N",
+      "acceptor_resseq": 669,
+      "acceptor_atom": "OD1",
+      "occ_apoT": 0.51,
+      "occ_apoWT": 0.33,
+      "delta_occ_T_minus_WT": 0.18,
+      "involves_658": false
+    },
+    {
+      "donor_resseq": 589,
+      "donor_atom": "N",
+      "acceptor_resseq": 587,
+      "acceptor_atom": "O",
+      "occ_apoT": 0.391,
+      "occ_apoWT": 0.213,
+      "delta_occ_T_minus_WT": 0.178,
+      "involves_658": false
+    },
+    {
+      "donor_resseq": 684,
+      "donor_atom": "N",
+      "acceptor_resseq": 721,
+      "acceptor_atom": "O",
+      "occ_apoT": 0.441,
+      "occ_apoWT": 0.273,
+      "delta_occ_T_minus_WT": 0.168,
+      "involves_658": false
+    },
+    {
+      "donor_resseq": 661,
+      "donor_atom": "N",
+      "acceptor_resseq": 711,
+      "acceptor_atom": "OD1",
+      "occ_apoT": 0.456,
+      "occ_apoWT": 0.623,
+      "delta_occ_T_minus_WT": -0.167,
+      "involves_658": false
+    },
+    {
+      "donor_resseq": 671,
+      "donor_atom": "ND1",
+      "acceptor_resseq": 669,
+      "acceptor_atom": "O",
+      "occ_apoT": 0.396,
+      "occ_apoWT": 0.237,
+      "delta_occ_T_minus_WT": 0.16,
+      "involves_658": false
+    },
+    {
+      "donor_resseq": 620,
+      "donor_atom": "N",
+      "acceptor_resseq": 618,
+      "acceptor_atom": "OD1",
+      "occ_apoT": 0.385,
+      "occ_apoWT": 0.23,
+      "delta_occ_T_minus_WT": 0.155,
+      "involves_658": false
+    },
+    {
+      "donor_resseq": 623,
+      "donor_atom": "OG",
+      "acceptor_resseq": 744,
+      "acceptor_atom": "OE1",
+      "occ_apoT": 0.75,
+      "occ_apoWT": 0.597,
+      "delta_occ_T_minus_WT": 0.153,
+      "involves_658": false
+    },
+    {
+      "donor_resseq": 689,
+      "donor_atom": "NH1",
+      "acceptor_resseq": 688,
+      "acceptor_atom": "O",
+      "occ_apoT": 0.729,
+      "occ_apoWT": 0.88,
+      "delta_occ_T_minus_WT": -0.151,
+      "involves_658": false
+    },
+    {
+      "donor_resseq": 704,
+      "donor_atom": "N",
+      "acceptor_resseq": 673,
+      "acceptor_atom": "O",
+      "occ_apoT": 0.565,
+      "occ_apoWT": 0.417,
+      "delta_occ_T_minus_WT": 0.148,
+      "involves_658": false
+    },
+    {
+      "donor_resseq": 723,
+      "donor_atom": "N",
+      "acceptor_resseq": 682,
+      "acceptor_atom": "O",
+      "occ_apoT": 0.331,
+      "occ_apoWT": 0.183,
+      "delta_occ_T_minus_WT": 0.148,
+      "involves_658": false
+    },
+    {
+      "donor_resseq": 672,
+      "donor_atom": "N",
+      "acceptor_resseq": 706,
+      "acceptor_atom": "OD1",
+      "occ_apoT": 0.407,
+      "occ_apoWT": 0.553,
+      "delta_occ_T_minus_WT": -0.146,
+      "involves_658": false
+    },
+    {
+      "donor_resseq": 585,
+      "donor_atom": "NH2",
+      "acceptor_resseq": 582,
+      "acceptor_atom": "OD2",
+      "occ_apoT": 0.025,
+      "occ_apoWT": 0.17,
+      "delta_occ_T_minus_WT": -0.145,
+      "involves_658": false
+    },
+    {
+      "donor_resseq": 613,
+      "donor_atom": "N",
+      "acceptor_resseq": 619,
+      "acceptor_atom": "OD1",
+      "occ_apoT": 0.216,
+      "occ_apoWT": 0.36,
+      "delta_occ_T_minus_WT": -0.144,
+      "involves_658": false
+    },
+    {
+      "donor_resseq": 623,
+      "donor_atom": "OG",
+      "acceptor_resseq": 668,
+      "acceptor_atom": "O",
+      "occ_apoT": 0.169,
+      "occ_apoWT": 0.31,
+      "delta_occ_T_minus_WT": -0.141,
+      "involves_658": false
+    },
+    {
+      "donor_resseq": 710,
+      "donor_atom": "N",
+      "acceptor_resseq": 669,
+      "acceptor_atom": "OD2",
+      "occ_apoT": 0.356,
+      "occ_apoWT": 0.487,
+      "delta_occ_T_minus_WT": -0.13,
+      "involves_658": false
+    }
+  ],
+  "saltbridges_differential_top": [
+    {
+      "cation_resseq": 585,
+      "anion_resseq": 582,
+      "occ_apoT": 0.155,
+      "occ_apoWT": 0.58,
+      "delta_occ_T_minus_WT": -0.425,
+      "involves_658": false
+    },
+    {
+      "cation_resseq": 710,
+      "anion_resseq": 614,
+      "occ_apoT": 0.07,
+      "occ_apoWT": 0.353,
+      "delta_occ_T_minus_WT": -0.283,
+      "involves_658": false
+    },
+    {
+      "cation_resseq": 710,
+      "anion_resseq": 669,
+      "occ_apoT": 0.87,
+      "occ_apoWT": 0.627,
+      "delta_occ_T_minus_WT": 0.243,
+      "involves_658": false
+    },
+    {
+      "cation_resseq": 665,
+      "anion_resseq": 745,
+      "occ_apoT": 0.915,
+      "occ_apoWT": 0.733,
+      "delta_occ_T_minus_WT": 0.182,
+      "involves_658": false
+    },
+    {
+      "cation_resseq": 649,
+      "anion_resseq": 634,
+      "occ_apoT": 0.145,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.145,
+      "involves_658": false
+    },
+    {
+      "cation_resseq": 650,
+      "anion_resseq": 721,
+      "occ_apoT": 0.133,
+      "occ_apoWT": 0.027,
+      "delta_occ_T_minus_WT": 0.106,
+      "involves_658": false
+    },
+    {
+      "cation_resseq": 709,
+      "anion_resseq": 614,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.1,
+      "delta_occ_T_minus_WT": -0.1,
+      "involves_658": false
+    },
+    {
+      "cation_resseq": 709,
+      "anion_resseq": 669,
+      "occ_apoT": 0.065,
+      "occ_apoWT": 0.147,
+      "delta_occ_T_minus_WT": -0.082,
+      "involves_658": false
+    },
+    {
+      "cation_resseq": 649,
+      "anion_resseq": 721,
+      "occ_apoT": 0.44,
+      "occ_apoWT": 0.513,
+      "delta_occ_T_minus_WT": -0.073,
+      "involves_658": false
+    },
+    {
+      "cation_resseq": 710,
+      "anion_resseq": 668,
+      "occ_apoT": 0.015,
+      "occ_apoWT": 0.053,
+      "delta_occ_T_minus_WT": -0.038,
+      "involves_658": false
+    },
+    {
+      "cation_resseq": 689,
+      "anion_resseq": 634,
+      "occ_apoT": 0.03,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.03,
+      "involves_658": false
+    },
+    {
+      "cation_resseq": 661,
+      "anion_resseq": 668,
+      "occ_apoT": 0.007,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.007,
+      "involves_658": false
+    },
+    {
+      "cation_resseq": 641,
+      "anion_resseq": 757,
+      "occ_apoT": 0.995,
+      "occ_apoWT": 1.0,
+      "delta_occ_T_minus_WT": -0.005,
+      "involves_658": false
+    },
+    {
+      "cation_resseq": 665,
+      "anion_resseq": 622,
+      "occ_apoT": 0.005,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.005,
+      "involves_658": false
+    },
+    {
+      "cation_resseq": 628,
+      "anion_resseq": 715,
+      "occ_apoT": 0.01,
+      "occ_apoWT": 0.007,
+      "delta_occ_T_minus_WT": 0.003,
+      "involves_658": false
+    },
+    {
+      "cation_resseq": 689,
+      "anion_resseq": 715,
+      "occ_apoT": 0.003,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.003,
+      "involves_658": false
+    },
+    {
+      "cation_resseq": 650,
+      "anion_resseq": 634,
+      "occ_apoT": 0.168,
+      "occ_apoWT": 0.167,
+      "delta_occ_T_minus_WT": 0.001,
+      "involves_658": false
+    },
+    {
+      "cation_resseq": 583,
+      "anion_resseq": 592,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.0,
+      "involves_658": false
+    },
+    {
+      "cation_resseq": 583,
+      "anion_resseq": 604,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.0,
+      "involves_658": false
+    },
+    {
+      "cation_resseq": 583,
+      "anion_resseq": 608,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.0,
+      "involves_658": false
+    },
+    {
+      "cation_resseq": 583,
+      "anion_resseq": 614,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.0,
+      "involves_658": false
+    },
+    {
+      "cation_resseq": 583,
+      "anion_resseq": 618,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.0,
+      "involves_658": false
+    },
+    {
+      "cation_resseq": 583,
+      "anion_resseq": 622,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.0,
+      "involves_658": false
+    },
+    {
+      "cation_resseq": 583,
+      "anion_resseq": 634,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.0,
+      "involves_658": false
+    },
+    {
+      "cation_resseq": 583,
+      "anion_resseq": 647,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.0,
+      "involves_658": false
+    }
+  ],
+  "saltbridges_involving_658": [
+    {
+      "cation_resseq": 658,
+      "anion_resseq": 582,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.0,
+      "involves_658": true
+    },
+    {
+      "cation_resseq": 658,
+      "anion_resseq": 592,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.0,
+      "involves_658": true
+    },
+    {
+      "cation_resseq": 658,
+      "anion_resseq": 604,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.0,
+      "involves_658": true
+    },
+    {
+      "cation_resseq": 658,
+      "anion_resseq": 608,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.0,
+      "involves_658": true
+    },
+    {
+      "cation_resseq": 658,
+      "anion_resseq": 614,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.0,
+      "involves_658": true
+    },
+    {
+      "cation_resseq": 658,
+      "anion_resseq": 618,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.0,
+      "involves_658": true
+    },
+    {
+      "cation_resseq": 658,
+      "anion_resseq": 622,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.0,
+      "involves_658": true
+    },
+    {
+      "cation_resseq": 658,
+      "anion_resseq": 634,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.0,
+      "involves_658": true
+    },
+    {
+      "cation_resseq": 658,
+      "anion_resseq": 647,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.0,
+      "involves_658": true
+    },
+    {
+      "cation_resseq": 658,
+      "anion_resseq": 664,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.0,
+      "involves_658": true
+    },
+    {
+      "cation_resseq": 658,
+      "anion_resseq": 668,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.0,
+      "involves_658": true
+    },
+    {
+      "cation_resseq": 658,
+      "anion_resseq": 669,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.0,
+      "involves_658": true
+    },
+    {
+      "cation_resseq": 658,
+      "anion_resseq": 672,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.0,
+      "involves_658": true
+    },
+    {
+      "cation_resseq": 658,
+      "anion_resseq": 698,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.0,
+      "involves_658": true
+    },
+    {
+      "cation_resseq": 658,
+      "anion_resseq": 703,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.0,
+      "involves_658": true
+    },
+    {
+      "cation_resseq": 658,
+      "anion_resseq": 715,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.0,
+      "involves_658": true
+    },
+    {
+      "cation_resseq": 658,
+      "anion_resseq": 721,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.0,
+      "involves_658": true
+    },
+    {
+      "cation_resseq": 658,
+      "anion_resseq": 731,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.0,
+      "involves_658": true
+    },
+    {
+      "cation_resseq": 658,
+      "anion_resseq": 745,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.0,
+      "involves_658": true
+    },
+    {
+      "cation_resseq": 658,
+      "anion_resseq": 757,
+      "occ_apoT": 0.0,
+      "occ_apoWT": 0.0,
+      "delta_occ_T_minus_WT": 0.0,
+      "involves_658": true
+    }
+  ],
+  "residue_658_verdict": "T658R does NOT form an obvious NEW persistent (>=50% occupancy) contact or salt bridge that WT lacks. Largest environment change is residue 628 (occ<4A apoT 0.47 vs apoWT 0.06, \u0394 +0.41). No 658-carboxylate salt bridge in either arm (>5% occ); the Arg engages backbone carbonyls/Thr-OG1, not an acidic side chain."
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Data for structural analysis of ITGA3 Thr658Arg",
+  "upload_type": "dataset",
+  "description": "Checksummed molecular-dynamics input structures, analysis-ready trajectories, AlphaMissense predictions, and FoldX inputs and outputs supporting the ITGA3 T658R manuscript and the itga3-t658r software repository. The coordinate-only structures follow UniProt P26006 and P05556. Starting models used AlphaFold 3 and Foldify (doi:10.1021/acs.jcim.6c01154).",
+  "creators": [
+    {"name": "Fülöp, Jozef", "orcid": "0000-0003-2599-7997"},
+    {"name": "Šícho, Martin", "orcid": "0000-0002-8771-1731"}
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "ITGA3",
+    "T658R",
+    "molecular dynamics trajectories",
+    "FoldX",
+    "AlphaMissense",
+    "AlphaFold 3",
+    "Foldify"
+  ],
+  "notes": "Patient sequencing and full solvated trajectories are excluded. See DATA_INVENTORY.json and CHECKSUMS.sha256 in the record."
+}

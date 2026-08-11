@@ -1,0 +1,15 @@
+name: itga3-t658r-md
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - openmm=8.4
+  - openmmforcefields=0.15
+  - pdbfixer
+  - mdanalysis=2.10
+  - mdtraj=1.11
+  - numpy=2.4
+  - pyyaml=6
+  - pip
+  - pip:
+      - -e .

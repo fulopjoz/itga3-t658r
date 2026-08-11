@@ -1,0 +1,48 @@
+{
+  "date": "2026-06-08",
+  "window_ns": 50.0,
+  "rmsf_convention": "per-rep superpose on own ref (rep1 frame0); 2nd half (NWIN//2:); sqrt(mean_frames((x-mean)^2 summed xyz)) per Ca *10 A; mean across reps",
+  "drmsf_max_A": 2.814,
+  "drmsf_max_resseq": 23,
+  "drmsf_whole_n": 1719,
+  "apoWT": {
+    "n_reps": 3,
+    "a3_mean_rmsf_A": 1.86,
+    "whole_mean_rmsf_A": 1.94
+  },
+  "apoT": {
+    "n_reps": 8,
+    "a3_mean_rmsf_A": 2.6,
+    "whole_mean_rmsf_A": 2.68
+  },
+  "cross_check": {
+    "tol": 0.1,
+    "verdict": "PASS",
+    "items": [
+      {
+        "name": "apoWT a3",
+        "value": 1.856,
+        "target": 1.86,
+        "pass": true
+      },
+      {
+        "name": "apoWT whole",
+        "value": 1.94,
+        "target": 1.94,
+        "pass": true
+      },
+      {
+        "name": "apoT a3",
+        "value": 2.595,
+        "target": 2.59,
+        "pass": true
+      },
+      {
+        "name": "apoT whole",
+        "value": 2.678,
+        "target": 2.68,
+        "pass": true
+      }
+    ]
+  }
+}

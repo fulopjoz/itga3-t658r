@@ -1,0 +1,74 @@
+{
+  "date": "2026-06-08",
+  "window_ns": 50.0,
+  "reference": "first frame of replica 1 (per arm)",
+  "plateau_tol_A": 0.5,
+  "arms": {
+    "apoWT": {
+      "n_reps": 3,
+      "rep_names": [
+        "rep_1",
+        "rep_2",
+        "rep_3"
+      ],
+      "n_ca": {
+        "whole": 1719,
+        "a3": 991,
+        "thigh": 91,
+        "genu": 26,
+        "calf1": 86
+      },
+      "whole_rmsd_final_mean_A": 7.957,
+      "whole_rmsd_final_per_rep_A": [
+        8.755,
+        7.696,
+        7.419
+      ],
+      "domain_rmsd_final_mean_A": {
+        "a3": 8.541,
+        "thigh": 1.574,
+        "genu": 1.578,
+        "calf1": 1.213
+      },
+      "plateau_ns": 44.5
+    },
+    "apoT": {
+      "n_reps": 8,
+      "rep_names": [
+        "rep_1",
+        "rep_2",
+        "rep_3",
+        "rep_4",
+        "rep_5",
+        "rep_6",
+        "rep_7",
+        "rep_8"
+      ],
+      "n_ca": {
+        "whole": 1719,
+        "a3": 991,
+        "thigh": 91,
+        "genu": 26,
+        "calf1": 86
+      },
+      "whole_rmsd_final_mean_A": 8.832,
+      "whole_rmsd_final_per_rep_A": [
+        7.604,
+        6.979,
+        10.869,
+        7.82,
+        9.371,
+        10.212,
+        9.569,
+        8.23
+      ],
+      "domain_rmsd_final_mean_A": {
+        "a3": 8.939,
+        "thigh": 1.384,
+        "genu": 1.905,
+        "calf1": 1.322
+      },
+      "plateau_ns": 47.0
+    }
+  }
+}

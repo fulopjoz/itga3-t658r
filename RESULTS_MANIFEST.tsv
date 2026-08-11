@@ -1,0 +1,9 @@
+result	producer	primary_input	reference_output	reported_in
+alpha-genu angle and Hedges g	src/itga3/analysis/angle.py	dry trajectories	reference/md/genu_angle.npz	Results and SI
+exact permutation p	src/itga3/analysis/angle.py	replica-level angle means	reference/md/genu_angle_summary.json	SI
+RMSD	src/itga3/analysis/rmsd.py	dry trajectories	reference/md/rmsd.npz	Results
+RMSF and delta RMSF	src/itga3/analysis/rmsf.py	dry trajectories	reference/md/rmsf.npz	Results
+residue-658 contacts	src/itga3/analysis/contacts.py	dry trajectories	reference/md/contacts.npz	Results
+block SEM and covariance overlap	src/itga3/analysis/convergence.py	dry trajectories	reference/md/convergence.npz	SI
+FoldX delta-delta G	src/itga3/foldx.py	FoldX input PDBs	data record foldx/reference	Results
+AlphaMissense score/class	src/itga3/alphamissense.py	P26006 substitution table	data record alphamissense/itga3_variants.tsv	Results

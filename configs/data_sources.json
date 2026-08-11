@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "note": "Paths are relative to the source directory passed to stage-data.",
+  "files": [
+    {
+      "source": "structures/wt.pdb",
+      "destination": "structures/wt.pdb",
+      "transform": "strip_pdb_metadata",
+      "role": "WT MD input"
+    },
+    {
+      "source": "structures/t658r.pdb",
+      "destination": "structures/t658r.pdb",
+      "transform": "strip_pdb_metadata",
+      "role": "T658R MD input"
+    },
+    {
+      "source": "trajectories/md_apo_wt_ecto_dry.pdb",
+      "destination": "trajectories/md_apo_wt_ecto_dry.pdb",
+      "role": "WT trajectory topology"
+    },
+    {
+      "source": "trajectories/md_apo_t658r_ecto_dry.pdb",
+      "destination": "trajectories/md_apo_t658r_ecto_dry.pdb",
+      "role": "T658R trajectory topology"
+    },
+    {
+      "source": "trajectories/md_apo_wt_ecto__rep_1.dcd",
+      "destination": "trajectories/md_apo_wt_ecto__rep_1.dcd",
+      "role": "WT analysis trajectory"
+    },
+    {
+      "source": "trajectories/md_apo_wt_ecto__rep_2.dcd",
+      "destination": "trajectories/md_apo_wt_ecto__rep_2.dcd",
+      "role": "WT analysis trajectory"
+    },
+    {
+      "source": "trajectories/md_apo_wt_ecto__rep_3.dcd",
+      "destination": "trajectories/md_apo_wt_ecto__rep_3.dcd",
+      "role": "WT analysis trajectory"
+    },
+    {
+      "source": "trajectories/md_apo_t658r_ecto__rep_1.dcd",
+      "destination": "trajectories/md_apo_t658r_ecto__rep_1.dcd",
+      "role": "T658R analysis trajectory"
+    },
+    {
+      "source": "trajectories/md_apo_t658r_ecto__rep_2.dcd",
+      "destination": "trajectories/md_apo_t658r_ecto__rep_2.dcd",
+      "role": "T658R analysis trajectory"
+    },
+    {
+      "source": "trajectories/md_apo_t658r_ecto__rep_3.dcd",
+      "destination": "trajectories/md_apo_t658r_ecto__rep_3.dcd",
+      "role": "T658R analysis trajectory"
+    },
+    {
+      "source": "trajectories/md_apo_t658r_ecto__rep_4.dcd",
+      "destination": "trajectories/md_apo_t658r_ecto__rep_4.dcd",
+      "role": "T658R analysis trajectory"
+    },
+    {
+      "source": "trajectories/md_apo_t658r_ecto__rep_5.dcd",
+      "destination": "trajectories/md_apo_t658r_ecto__rep_5.dcd",
+      "role": "T658R analysis trajectory"
+    },
+    {
+      "source": "trajectories/md_apo_t658r_ecto__rep_6.dcd",
+      "destination": "trajectories/md_apo_t658r_ecto__rep_6.dcd",
+      "role": "T658R analysis trajectory"
+    },
+    {
+      "source": "trajectories/md_apo_t658r_ecto__rep_7.dcd",
+      "destination": "trajectories/md_apo_t658r_ecto__rep_7.dcd",
+      "role": "T658R analysis trajectory"
+    },
+    {
+      "source": "trajectories/md_apo_t658r_ecto__rep_8.dcd",
+      "destination": "trajectories/md_apo_t658r_ecto__rep_8.dcd",
+      "role": "T658R analysis trajectory"
+    },
+    {
+      "source": "alphamissense/itga3_variants.tsv",
+      "destination": "alphamissense/itga3_variants.tsv",
+      "role": "AlphaMissense values"
+    },
+    {
+      "source": "foldx/ITGA3_AF_P26006.pdb",
+      "destination": "foldx/ITGA3_AF_P26006.pdb",
+      "role": "FoldX monomer input"
+    },
+    {
+      "source": "foldx/dimer_wt.pdb",
+      "destination": "foldx/dimer_wt.pdb",
+      "role": "FoldX dimer input"
+    },
+    {
+      "source": "foldx/reference/Average_ITGA3_AF_P26006_Repair.fxout",
+      "destination": "foldx/reference/Average_ITGA3_AF_P26006_Repair.fxout",
+      "role": "FoldX monomer result"
+    },
+    {
+      "source": "foldx/reference/Dif_ITGA3_AF_P26006_Repair.fxout",
+      "destination": "foldx/reference/Dif_ITGA3_AF_P26006_Repair.fxout",
+      "role": "FoldX monomer runs"
+    },
+    {
+      "source": "foldx/reference/Average_dimer_wt_Repair.fxout",
+      "destination": "foldx/reference/Average_dimer_wt_Repair.fxout",
+      "role": "FoldX dimer result"
+    },
+    {
+      "source": "foldx/reference/Dif_dimer_wt_Repair.fxout",
+      "destination": "foldx/reference/Dif_dimer_wt_Repair.fxout",
+      "role": "FoldX dimer runs"
+    }
+  ]
+}
